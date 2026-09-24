@@ -1,0 +1,1 @@
+tenbis-credit is unofficial and not affiliated with 10bis · [Source](https://github.com/netanelbarel/tenbis-credit) · [PyPI](https://pypi.org/project/tenbis-credit/) · [Report an issue](https://github.com/netanelbarel/tenbis-credit/issues)
